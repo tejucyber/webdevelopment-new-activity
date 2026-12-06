@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>healthCare Hospital</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: #f7f4fa;
+            color: #352d40;
+        }
+
+        header, footer {
+            background: #56345e;
+            color: white;
+            text-align: center;
+            padding: 18px;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #f5c6d6;
+        }
+
+        main {
+            width: 92%;
+            max-width: 900px;
+            margin: 25px auto;
+        }
+
+        section {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 9px #e4dce9;
+        }
+
+        h2 { color: #80518a; }
+
+        .card {
+            background: #fcebf2;
+            border-left: 5px solid #c76b91;
+            padding: 14px;
+            margin: 12px 0;
+            border-radius: 7px;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            box-sizing: border-box;
+            border: 1px solid #cbbbd2;
+            border-radius: 5px;
+        }
+
+        button {
+            background: #80518a;
+            color: white;
+            padding: 11px 18px;
+            border: none;
+            border-radius: 5px;
+            margin-top: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #56345e;
+        }
+
+        @media(max-width:600px) {
+            nav a {
+                display: inline-block;
+                margin: 6px;
+            }
+            main { width: 94%; }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>CityCare Hospital</h1>
+    <p>Your Health, Our Priority</p>
+
+    <nav>
+        <a href="#doctors">Doctors</a>
+        <a href="#booking">Book Appointment</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+    <section>
+        <h2>Welcome to CityCare Hospital</h2>
+        <p>Find a doctor and request an appointment through our simple booking form.</p>
+    </section>
+
+    <section id="doctors">
+        <h2>Our Specialists</h2>
+
+        <div class="card">
+            <h3>Dr. Arjun Rao</h3>
+            <p>Cardiologist | 9 AM - 12 PM</p>
+        </div>
+
+        <div class="card">
+            <h3>Dr. Ananya</h3>
+            <p>Dermatologist | 10 AM - 2 PM</p>
+        </div>
+
+        <div class="card">
+            <h3>Dr. Kiran</h3>
+            <p>General Physician | 2 PM - 5 PM</p>
+        </div>
+    </section>
+
+    <section id="booking">
+        <h2>Request an Appointment</h2>
+
+        <form>
+            <label>Patient Name:</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Age:</label>
+            <input type="number" min="1" max="120" placeholder="Enter your age" required>
+
+            <label>Phone Number:</label>
+            <input type="tel" placeholder="Enter phone number" required>
+
+            <label>Select Doctor:</label>
+            <select required>
+                <option value="">Choose a doctor</option>
+                <option>Dr. Arjun Rao</option>
+                <option>Dr. Ananya</option>
+                <option>Dr. Kiran</option>
+            </select>
+
+            <label>Appointment Date:</label>
+            <input type="date" required>
+
+            <button type="submit">Submit Request</button>
+        </form>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Phone: 9876501234</p>
+        <p>Email: citycare@example.com</p>
+        <p>Address: Vijayawada, Andhra Pradesh</p>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 HealthCare Hospital | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
